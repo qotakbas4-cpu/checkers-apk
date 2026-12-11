@@ -1,0 +1,6 @@
+{
+  "appId": "com.chesspro.android",
+  "appName": "Шахматы",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
